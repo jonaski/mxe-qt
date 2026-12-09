@@ -3,8 +3,8 @@
 PKG             := libmariadbclient
 $(PKG)_WEBSITE  := https://mariadb.org/
 $(PKG)_IGNORE   :=
-$(PKG)_VERSION  := 3.4.11
-$(PKG)_CHECKSUM := 521c0712e9291fa96558df9e2ff431376a3a79329f13751896b694cae12765b4
+$(PKG)_VERSION  := 3.4.12
+$(PKG)_CHECKSUM := 212f15c99175e4b167c765576bec69f893809099957f78fca29b4f1b921c09d7
 $(PKG)_SUBDIR   := mariadb-connector-c-$($(PKG)_VERSION)-src
 $(PKG)_FILE     := $($(PKG)_SUBDIR).tar.gz
 $(PKG)_URL      := https://archive.mariadb.org/connector-c-$($(PKG)_VERSION)/$($(PKG)_FILE)
