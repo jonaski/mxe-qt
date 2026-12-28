@@ -4,8 +4,8 @@ PKG             := mman-win32
 $(PKG)_WEBSITE  := https://code.google.com/p/mman-win32/
 $(PKG)_DESCR    := A light implementation of the mmap functions for MinGW
 $(PKG)_IGNORE   :=
-$(PKG)_VERSION  := bef5d7b
-$(PKG)_CHECKSUM := e1b676a47c85255f154b6654b404ea13cf78ce3822accfc024f8ca27688166e2
+$(PKG)_VERSION  := bdfc71d
+$(PKG)_CHECKSUM := b1629472cb8eadbca71dadbd06da95ddde7a88f8f05b67f52c83ca5adc56cebb
 $(PKG)_GH_CONF  := alitrack/mman-win32/branches/master
 $(PKG)_DEPS     := cc
 
